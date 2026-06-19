@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sistema de Cadastro de Funcionários</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>Sistema de Cadastro de Funcionários</h1>
+      </header>
+
+      <div class="content">
+        <div class="form-container">
+          <h2>Cadastrar Funcionário</h2>
+          <form id="funcionarioForm">
+            <div class="form-group">
+              <label for="nome">Nome:</label>
+              <input
+                type="text"
+                id="nome"
+                name="nome"
+                required
+                placeholder="Digite o nome completo"
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email:</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                required
+                placeholder="exemplo@email.com"
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="cargo">Cargo:</label>
+              <input
+                type="text"
+                id="cargo"
+                name="cargo"
+                required
+                placeholder="Digite o cargo"
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="salario">Salário:</label>
+              <input
+                type="number"
+                id="salario"
+                name="salario"
+                step="0.01"
+                required
+                placeholder="0,00"
+              />
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn-submit">Cadastrar</button>
+              <button type="button" id="btnCancelar" class="btn-cancel">
+                Cancelar
+              </button>
+            </div>
+          </form>
+        </div>
+
+        <div class="list-container">
+          <h2>Funcionários Cadastrados</h2>
+          <div id="searchBox">
+            <input
+              type="text"
+              id="searchInput"
+              placeholder="🔍 Buscar funcionário..."
+              class="search-input"
+            />
+          </div>
+          <div id="funcionariosList" class="funcionarios-list"></div>
+        </div>
+      </div>
+    </div>
+
+    <div id="confirmModal" class="modal">
+      <div class="modal-content">
+        <h3>Confirmar Exclusão</h3>
+        <p>Tem certeza que deseja excluir este funcionário?</p>
+        <div class="modal-buttons">
+          <button id="confirmDelete" class="btn-danger">Excluir</button>
+          <button id="cancelDelete" class="btn-secondary">Cancelar</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
